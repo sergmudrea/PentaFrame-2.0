@@ -1,0 +1,19 @@
+detectors:
+  i2c:
+    bus: 1
+    eeprom_addresses: [80,81,82,83,84,85,86,87]   # 0x50..0x57
+
+module_db: /etc/pfmd/modules.yaml
+scan_interval: 2
+api_port: 8080
+hall_sensor_pin: 5   # BCM pin для датчика Холла (если нет - закомментируйте)
+
+power:
+  pins:
+    0: 23
+    1: 24
+    2: 25
+
+resources:
+  spi_cs: [8,7,1,2]
+  uarts: [/dev/ttyAMA0, /dev/ttyAMA1, /dev/ttyAMA2]
