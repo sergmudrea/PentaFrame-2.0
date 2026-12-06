@@ -1,0 +1,16 @@
+# Имя драйвера совпадает с полем 'driver' в EEPROM модуля
+hackrf:
+  kernel_module: hackrf
+  script: /usr/local/bin/pfmd-hackrf-init.sh
+
+proxmark:
+  kernel_module: cdc_acm
+  script: /usr/local/bin/pfmd-proxmark-init.sh
+
+serial_analyzer:
+  kernel_module: null
+  script: null   # будет использовать прямой UART
+
+generic:
+  kernel_module: null
+  script: null

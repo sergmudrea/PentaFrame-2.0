@@ -1,0 +1,4 @@
+smbus2>=0.4.0
+aiohttp>=3.8.0
+PyYAML>=6.0
+RPi.GPIO>=0.7.1

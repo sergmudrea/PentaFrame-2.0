@@ -1,0 +1,8 @@
+detectors:
+  i2c:
+    bus: 1
+    eeprom_addresses: [80, 81, 82, 83, 84, 85, 86, 87]  # 0x50-0x57
+
+module_db: /etc/pfmd/modules.yaml
+scan_interval: 2
+api_port: 8080
