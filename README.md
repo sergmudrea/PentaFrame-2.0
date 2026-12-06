@@ -1,3 +1,34 @@
+# PentaFrame 2.0
+
+**A pocket modular computer on the Raspberry Pi CM5, its operating system and its snap-on modules, in one repository.**
+Русский — [ниже](#pentaframe-20--по-русски).
+
+| Part | Folder | What it is | State |
+|---|---|---|---|
+| **Penta OS** | [`src/`](src/), [`services/`](services/), [`containers/`](containers/), [`config/`](config/) | Debian-based OS: install software from any ecosystem into its own container, mode switcher (phone, desktop, pentest, router, smart home, AI node) | prototype, see [docs/AUDIT_AND_IMPROVEMENTS.md](docs/AUDIT_AND_IMPROVEMENTS.md) |
+| **Carrier board** | [`pentaframe-carrier/`](pentaframe-carrier/) | KiCad project for the CM5: power, USB tree, RF front end, LTE/5G, HMI, the PMC-128 module port | schematic and layout draft |
+| **Module daemon (pfmd)** | [`modules/pfmd/`](modules/pfmd/) | finds snap-on modules by their I2C EEPROM, switches slot power, hands out buses, REST API; PMC-128 connector and EEPROM format specs | alpha (formerly the `pentaframe-pfmd` repository, history kept) |
+
+How the parts fit: the **carrier board** carries the CM5 and the PMC-128 port. **Modules** snap onto that port. **pfmd** (to become `pentad` in Penta OS) recognises the modules and powers them. **Penta OS** runs on top.
+
+Related: **[PentaFrame Pre-Model](https://github.com/sergmudrea/pentaframe-pre-model)** tests the same idea today on retired office PCs: a self-installing home compute farm with an AI orchestrator. It runs on hardware that already exists while this one is being built.
+
+Licences: Penta OS is GPL-3.0-or-later ([LICENSE](LICENSE)); `modules/pfmd` keeps its Apache-2.0 licence ([modules/pfmd/LICENSE](modules/pfmd/LICENSE)).
+
+### PentaFrame 2.0 — по-русски
+
+**Карманный модульный компьютер на Raspberry Pi CM5, его операционная система и модули-«лего» — в одном репозитории.**
+
+- **Penta OS** (`src/`, `services/`, `containers/`, `config/`) — ОС на Debian. Программы из любых источников ставятся каждая в свой контейнер; режимы: телефон, ПК, пентест, роутер, умный дом, ИИ-узел. Это прототип; список того, что надо починить, — в [docs/AUDIT_AND_IMPROVEMENTS.md](docs/AUDIT_AND_IMPROVEMENTS.md).
+- **Несущая плата** (`pentaframe-carrier/`) — проект KiCad под CM5: питание, USB, радиочасть, LTE/5G, органы управления, разъём модулей PMC-128. Черновик схемы и разводки.
+- **Демон модулей pfmd** (`modules/pfmd/`) — находит модули по чипу памяти на I2C, включает питание слотов, раздаёт шины, отдаёт REST API; там же описания разъёма PMC-128 и формата памяти модулей. Альфа. Раньше это был отдельный репозиторий `pentaframe-pfmd`, история сохранена.
+
+Как части связаны: плата несёт CM5 и разъём PMC-128, на разъём защёлкиваются модули, pfmd (в Penta OS он станет `pentad`) их распознаёт и включает, сверху работает Penta OS.
+
+Родственный проект — **[PentaFrame Pre-Model](https://github.com/sergmudrea/pentaframe-pre-model)**: та же идея уже сегодня на списанных офисных ПК — самоустанавливающаяся домашняя ферма с ИИ-оркестратором. Она работает на существующем железе, пока это железо разрабатывается.
+
+---
+
 # Penta OS — The Universal Computing Platform
 
 ![Penta OS Logo](https://via.placeholder.com/200x100?text=Penta+OS)

@@ -1,3 +1,6 @@
+> **Part of [PentaFrame 2.0](../../README.md).** This folder was the separate `pentaframe-pfmd` repository.
+> The install steps below were written for a different folder layout (`pfmd/`, `config/`, `systemd/`): the files are all in this one folder for now.
+
 # PentaFrame Module Daemon (pfmd)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
