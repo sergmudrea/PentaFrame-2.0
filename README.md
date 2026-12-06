@@ -11,7 +11,7 @@
 
 How the parts fit: the **carrier board** carries the CM5 and the PMC-128 port. **Modules** snap onto that port. **pfmd** (to become `pentad` in Penta OS) recognises the modules and powers them. **Penta OS** runs on top.
 
-Related: **[PentaFrame Pre-Model](https://github.com/sergmudrea/pentaframe-pre-model)** tests the same idea today on retired office PCs: a self-installing home compute farm with an AI orchestrator. It runs on hardware that already exists while this one is being built.
+Related: **[PentaFrame](https://github.com/sergmudrea/PentaFrame)** (the pre-model) tests the same idea today on retired office PCs: a self-installing home compute farm with an AI orchestrator. It runs on hardware that already exists while this one is being built.
 
 Licences: Penta OS is GPL-3.0-or-later ([LICENSE](LICENSE)); `modules/pfmd` keeps its Apache-2.0 licence ([modules/pfmd/LICENSE](modules/pfmd/LICENSE)).
 
@@ -25,7 +25,7 @@ Licences: Penta OS is GPL-3.0-or-later ([LICENSE](LICENSE)); `modules/pfmd` keep
 
 Как части связаны: плата несёт CM5 и разъём PMC-128, на разъём защёлкиваются модули, pfmd (в Penta OS он станет `pentad`) их распознаёт и включает, сверху работает Penta OS.
 
-Родственный проект — **[PentaFrame Pre-Model](https://github.com/sergmudrea/pentaframe-pre-model)**: та же идея уже сегодня на списанных офисных ПК — самоустанавливающаяся домашняя ферма с ИИ-оркестратором. Она работает на существующем железе, пока это железо разрабатывается.
+Родственный проект — **[PentaFrame](https://github.com/sergmudrea/PentaFrame)** (пре-модель): та же идея уже сегодня на списанных офисных ПК — самоустанавливающаяся домашняя ферма с ИИ-оркестратором. Она работает на существующем железе, пока это железо разрабатывается.
 
 ---
 
